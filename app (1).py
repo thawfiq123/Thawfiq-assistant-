@@ -7,7 +7,7 @@ from engines.doc_generator import generate_pdf_bytes
 
 st.set_page_config(page_title='Thawfiq Assistant', page_icon='⚡', layout='centered')
 
-for k in ['APP_PASSWORD', 'GROQ_API_KEY', 'GEMINI_API_KEY']:
+for  k in ['APP_PASSWORD', 'GROQ_API_KEY', 'GEMINI_API_KEY']:
 if k in st.secrets and not os.getenv(k):
 os.environ[k] = st.secrets[k]
 
